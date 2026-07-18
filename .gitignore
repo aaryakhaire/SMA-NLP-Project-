@@ -1,0 +1,20 @@
+# ── Large dataset files (download from Zenodo 3941387) ──────────────────────
+*_pre_features_tfidf_256.csv
+
+# ── Generated CSV checkpoints (produced by 01_pipeline.py) ──────────────────
+merged_raw.csv
+merged_balanced.csv
+train_df.csv
+test_df.csv
+
+# ── DistilBERT model directories (produced by 08_transformer.py, ~500MB each)
+transformer_unscrubbed/
+transformer_scrubbed/
+
+# ── Python / OS noise ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.egg-info/
+.env
